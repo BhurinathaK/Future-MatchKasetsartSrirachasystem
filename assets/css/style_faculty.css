@@ -1,0 +1,257 @@
+header {
+    text-align: center;
+    background-color: #006C67; /* สีพื้นหลัง */
+    border-bottom: 2px solid #12590f; /* เส้นขอบล่าง */
+    margin-bottom: -20px; /* ระยะห่างระหว่าง header กับ faculty-container */
+    padding: 45px 50px;
+    font-size: 1.5em;
+    position: relative;
+    clip-path: polygon(0 70%, 20% 95%, 40% 80%, 61% 65%, 80% 83%, 100% 68%, 100% 0, 0 0);
+}
+
+/* ปรับปรุงตัวอักษรของ h1 */
+header h1 {
+    font-size: 24px;
+    color: #ffffff;
+    position: relative;
+    margin-top: -10px;
+}
+
+.logo {
+    width: 60px; /* ขนาดโลโก้ */
+    height: auto;
+    position: absolute;
+    left: 20px;
+    top: 40%;
+    transform: translateY(-50%);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+
+/* ทำให้ body และ html ไม่มี margin/padding */
+html, body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+.faculty-container { 
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
+    width: 100vw;
+    position: relative;
+    align-items: stretch;
+    flex-grow: 1;
+}
+
+/* คอลัมน์ */
+.faculty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    padding: 20px;
+    height: auto;
+    min-height: 500px;
+    
+}
+
+/* ตั้งค่ารูปร่างของคอลัมน์ */
+.faculty {
+    margin: 0;
+    padding: 40px 20px;
+    color: white;
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    flex-grow: 1;
+}
+
+.faculty:nth-child(1) { 
+    background-color: #FF8C42; 
+    clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%);
+}
+
+.faculty:nth-child(2) { 
+    background-color: #42A5F5; 
+    clip-path: polygon(0 10%, 100% 5%, 100% 100%, 0 100%);
+}
+
+.faculty:nth-child(3) { 
+    background-color: #433E92; 
+    clip-path: polygon(0 5%, 100% 0, 100% 100%, 0 100%);
+}
+
+.faculty:nth-child(4) { 
+    background-color: #1E2782; 
+    clip-path: polygon(0 0, 100% 5%, 100% 100%, 0 100%);
+}
+
+.faculty:nth-child(5) { 
+    background-color: #9D3636; 
+    clip-path: polygon(0 5%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* ข้อความในคอลัมน์ */
+.faculty h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.faculty p {
+    font-size: 16px;
+    line-height: 1.5;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 80%;
+}
+
+/* ขนาดรูปภาพ */
+.faculty img {
+    width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+    flex-shrink: 0;
+}
+
+/*GIF*/
+.faculty img {
+    width: 120px;
+    height: auto;
+    transition: content 0.3s ease-in-out;
+}
+
+.faculty:nth-child(1) img { /* เลือกเฉพาะคอลัมน์ที่ต้องการ (เช่น นักทดลอง) */
+    content: url("/p_pro/คำนวณ.png"); /* รูปปกติ */
+}
+
+.faculty:nth-child(1):hover img {
+    content: url("/p_pro/animation_นักคำนวณ.gif"); /* เปลี่ยนเป็น GIF เมื่อ hover */
+}
+
+.faculty:nth-child(2) img { /* เลือกเฉพาะคอลัมน์ที่ต้องการ (เช่น นักทดลอง) */
+    content: url("/p_pro/วางแผน.png"); /* รูปปกติ */
+}
+
+.faculty:nth-child(2):hover img {
+    content: url("/p_pro/animation_นักวางแผน.gif"); /* เปลี่ยนเป็น GIF เมื่อ hover */
+}
+
+.faculty:nth-child(3) img { /* เลือกเฉพาะคอลัมน์ที่ต้องการ (เช่น นักทดลอง) */
+    content: url("/p_pro/ทดลอง.png"); /* รูปปกติ */
+}
+
+.faculty:nth-child(3):hover img {
+    content: url("/p_pro/animation_นักทดลอง.gif"); /* เปลี่ยนเป็น GIF เมื่อ hover */
+}
+
+.faculty:nth-child(4) img { /* เลือกเฉพาะคอลัมน์ที่ต้องการ (เช่น นักทดลอง) */
+    content: url("/p_pro/พานิช1.png"); /* รูปปกติ */
+}
+
+.faculty:nth-child(4):hover img {
+    content: url("/p_pro/animation_พาณิช.gif"); /* เปลี่ยนเป็น GIF เมื่อ hover */
+}
+
+.faculty:nth-child(5) img { /* เลือกเฉพาะคอลัมน์ที่ต้องการ (เช่น นักทดลอง) */
+    content: url("/p_pro/วิศวะ.png"); /* รูปปกติ */
+}
+
+.faculty:nth-child(5):hover img {
+    content: url("/p_pro/animation_นักประดิษฐ์.gif"); /* เปลี่ยนเป็น GIF เมื่อ hover */
+}
+
+/* เพิ่มเอฟเฟกต์เมื่อโฮเวอร์ */
+.faculty {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer; /* ทำให้รู้ว่าสามารถคลิกได้ */
+}
+
+.faculty:hover {
+    text-shadow: -2px -2px 0 black,  
+                 2px -2px 0 black,  
+                -2px  2px 0 black,  
+                 2px  2px 0 black; /* กำ /* กำหนดเงาสีขาวรอบตัวอักษร */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2); /* เพิ่มเงา */
+    transform: scale(1.06); /* ทำให้ขยายขึ้นเล็กน้อยเมื่อเอาเมาส์วาง */
+}
+
+.faculty-container:hover .faculty {
+    filter: blur(3px); /* ทำให้ทุกคอลัมน์เบลอ */
+    transition: filter 0.3s ease;
+}
+
+.faculty-container .faculty:hover {
+    filter: blur(0px); /* คอลัมน์ที่ hover จะไม่เบลอ */
+    transform: scale(1.06); /* ขยายคอลัมน์ที่ hover */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+
+.quiz-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #ffffff;
+    color: #006C67;
+    border: 2px solid #006C67;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1em;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.quiz-button:hover {
+    background-color: #B2BB1E;
+    color: white;
+    border-color: #006C67;
+}
+
+/* สไตล์ของ Footer ก่อนเปลี่ยน */
+footer {
+    background-color: #006C67;
+    color: white;
+    font-size: clamp(12px, 2vw, 24px);
+    font-weight: bold;
+    padding: 60px 20px 40px 20px;  /* เพิ่ม padding-top จากเดิม */
+    display: flex;
+    flex-direction: column; /* เพื่อให้ปุ่มอยู่ใต้ข้อความ */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    clip-path: polygon(
+        0 20%, 15% 5%, 35% 15%, 50% 5%, 
+        65% 15%, 85% 5%, 100% 20%, 
+        100% 100%, 0 100%
+    ); /* ลดสัดส่วนหยักด้านบน */
+}
+

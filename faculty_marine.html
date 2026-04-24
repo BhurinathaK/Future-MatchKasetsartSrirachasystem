@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future match KUSRC</title>
+    <link rel="stylesheet" href="assets/css/style_faculty_marine.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="p_pro/logo1.png" alt="KU Logo" class="logo">
+        <div class="header-text">
+            <h1>นักเดินเรือ</h1>
+            <h2>คณะพาณิชยนาวีนานาชาติ</h2>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- รูปอยู่ด้านซ้าย -->
+        <div class="character-container">
+            <img src="p_pro/animation_พาณิช.gif" alt="ตัวละครนักเดินเรือ" class="character">
+        </div>
+    
+        <!-- ปุ่มอยู่ด้านขวา -->
+        <div class="subject-container">
+            <div class="subject-buttons">
+                <button onclick="navigateTo('faculty_branch_marine_science.html')">วิทยาศาสตร์การเดินเรือ</button>
+                <button onclick="navigateTo('faculty_branch_marine_transport.html')">การขนส่งทางทะเล</button>
+                <button onclick="navigateTo('faculty_branch_marine_architecture.html')">วิศวกรรมต่อเรือและวิศวกรรมสมุทรศาสตร์</button>
+                <button onclick="navigateTo('faculty_branch_marine_mechanical.html')">วิศวกรรมเครื่องกลเรือ</button>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer ที่มีรอยหยักและกล่องข้อความ -->
+    <footer>
+        <div class="message-box">
+            เธอสนใจใน คณะพาณิชยนาวีนานาชาติ ของเรางั้นหรอ ? สามารถกดอ่านได้เลย แล้วอย่าลืมว่าที่นี้"วินัย"คือสิ่งสำคัญ
+            <button class="back-button" onclick="goBack()">ย้อนกลับ</button>
+        </div>
+    </footer>
+
+    <script>
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+    
+        function goBack() {
+            if (document.referrer) {
+                window.location.href = document.referrer; // พากลับไปยังหน้าที่มา
+            } else {
+                window.history.back(); // ถ้าไม่มี referrer ให้ใช้ history.back()
+            }
+        }
+    </script>    
+</body>
+</html>
+
+
+

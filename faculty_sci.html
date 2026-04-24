@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future match KUSRC</title>
+    <link rel="stylesheet" href="assets/css/style_faculty_sci.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="p_pro/logo1.png" alt="KU Logo" class="logo">
+        <div class="header-text">
+            <h1>นักทดลอง</h1>
+            <h2>คณะวิทยาศาสตร์</h2>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- รูปอยู่ด้านซ้าย -->
+        <div class="character-container">
+            <img src="p_pro/animation_นักทดลอง.gif" alt="ตัวละครนักทดลอง" class="character">
+        </div>
+    
+        <!-- ปุ่มอยู่ด้านขวา -->
+        <div class="subject-container">
+            <div class="subject-buttons">
+                <button onclick="navigateTo('faculty_branch_sci_cs.html')">วิทยาการคอมพิวเตอร์</button>
+                <button onclick="navigateTo('faculty_branch_sci_it.html')">เทคโนโลยีสารสนเทศ</button>
+                <button onclick="navigateTo('faculty_branch_sci_tech.html')">วิทยาการและเทคโนโลยีดิจิทัล</button>
+                <button onclick="navigateTo('faculty_branch_sci_env.html')">วิทยาศาสตร์และเทคโนโลยีสิ่งแวดล้อม</button>
+                <button onclick="navigateTo('faculty_branch_sci_chemistry.html')">วิทยาศาสตร์และเทคโนโลยีเคมีประยุกต์</button>
+                <button onclick="navigateTo('faculty_branch_sci_physics.html')">ฟิสิกส์</button>
+                <button class="full-width" onclick="navigateTo('faculty_branch_sci_actuarial.html')">วิทยาการวิเคราะห์ข้อมูล และคณิตศาสตร์ประกันภัย</button>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer ที่มีรอยหยักและกล่องข้อความ -->
+    <footer>
+        <div class="message-box">
+            เธอสนใจสาขาไหนของ คณะวิทยาศาสตร์ ของเราไหม? สามารถถามฉันมาได้นะ
+            <button class="back-button" onclick="goBack()">ย้อนกลับ</button>
+        </div>
+    </footer>
+
+    <script>
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+    
+        function goBack() {
+            if (document.referrer) {
+                window.location.href = document.referrer; // พากลับไปยังหน้าที่มา
+            } else {
+                window.history.back(); // ถ้าไม่มี referrer ให้ใช้ history.back()
+            }
+        }
+    </script>    
+</body>
+</html>
+
+
+

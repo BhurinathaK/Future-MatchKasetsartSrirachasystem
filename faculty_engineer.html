@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future match KUSRC</title>
+    <link rel="stylesheet" href="assets/css/style_faculty_engineer.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="p_pro/logo1.png" alt="KU Logo" class="logo">
+        <div class="header-text">
+            <h1>นักประดิษฐ์</h1>
+            <h2>คณะวิศวกรรมศาสตร์</h2>
+        </div>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- รูปอยู่ด้านซ้าย -->
+        <div class="character-container">
+            <img src="p_pro/animation_นักประดิษฐ์.gif" alt="ตัวละครนักประดิษฐ์" class="character">
+        </div>
+    
+        <!-- ปุ่มอยู่ด้านขวา -->
+        <div class="subject-container">
+            <div class="subject-buttons">
+                <button onclick="navigateTo('faculty_branch_engineer_B.Eng.html')">วิศวกรรมอุตสาหการ</button>
+                <button onclick="navigateTo('faculty_branch_engineer_B.E.html')">วิศวกรรมไฟฟ้าและอิเล็กทรอนิกส์</button>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Footer ที่มีรอยหยักและกล่องข้อความ -->
+    <footer>
+        <div class="message-box">
+            หือ..เธอสนใจใน คณะวิศวกรรมศาสตร์ ของเราหรอแล้ว สาขาไหนละ? สามารถกดอ่านได้เลย
+            <button class="back-button" onclick="goBack()">ย้อนกลับ</button>
+        </div>
+    </footer>
+
+    <script>
+        function navigateTo(page) {
+            window.location.href = page;
+        }
+    
+        function goBack() {
+            if (document.referrer) {
+                window.location.href = document.referrer; // พากลับไปยังหน้าที่มา
+            } else {
+                window.history.back(); // ถ้าไม่มี referrer ให้ใช้ history.back()
+            }
+        }
+    </script>    
+</body>
+</html>
+
+
+

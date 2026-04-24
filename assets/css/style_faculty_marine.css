@@ -1,0 +1,182 @@
+
+/* พื้นหลังหลักของหน้า */
+body {
+    display : flex;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #A09AD7; /* สีพื้นหลังม่วง */
+}
+
+html, body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+    height: 100%;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #1E2782;
+    padding: 15px 20px;
+    position: relative;
+}
+
+/* โลโก้ */
+.logo {
+    width: 70px;
+    height: auto;
+    margin-right: 15px;
+}
+
+/* ข้อความหัวข้อ */
+.header-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-text h1 {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+.header-text h2 {
+    font-size: 1.2em;
+    font-weight: normal;
+    color: white;
+    margin: 0;
+}
+
+/* Main */
+main {
+    background-color: #1E2782;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px; /* ลด Padding ลงให้ใกล้ Header */
+    position: relative;
+    height: 60vh; /* ลดความสูงลงเพื่อให้เนื้อหาอยู่ใกล้ Header */
+}
+
+/* รูปภาพตัวละครด้านซ้าย */
+.character-container {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* ทำให้รูปขยับขึ้นไปด้านบน */
+}
+
+/* รูปตัวละคร */
+.character {
+    display: flex;
+    max-width: 90%;
+    height: 100vh;
+    height: auto;
+    opacity: 0.8;
+    margin-top: -20px; /* ทำให้รูปขยับขึ้น */
+}
+
+/* คอลัมน์ปุ่มด้านขวา */
+.subject-container {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: -20px; /* ขยับปุ่มขึ้น */
+}
+
+
+/* ปุ่มเลือกสาขาวิชา */
+.subject-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    width: 100%;
+}
+
+.subject-buttons button {
+    background-color: white;
+    border: 3px solid #007BFF;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #1E2782;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.subject-buttons button:hover {
+    background-color: #B0C4DE;
+}
+
+/* ปุ่มเดียวที่กินสองช่อง */
+.subject-buttons button.full-width {
+    grid-column: span 2;
+}
+
+/* Footer ที่มีรอยหยัก และใส่กล่องข้อความ */
+footer {
+    background-color: white;
+    color: white;
+    padding: 40px 10px; /* เพิ่ม padding เพื่อเพิ่มความสูง */
+    font-size: 1.1em;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    height: 140px; /* ขยายความสูงของ Footer */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* จัดตำแหน่งให้อยู่ด้านล่าง */
+    clip-path: polygon(0 30%, 20% 10%, 40% 20%, 60% 30%, 80% 15%, 100% 30%, 100% 100%, 0 100%);
+}
+
+/* กล่องข้อความข้างใน Footer */
+.message-box {
+    width: 90%;
+    max-width: 100vw;
+    background-color: white;
+    border: 3px solid #007BFF;
+    border-radius: 15px;
+    padding: 15px; /* ลด padding ลงให้ดูสมดุล */
+    font-size: 18px; /* ขนาดข้อความ */
+    font-weight: bold;
+    color: #1E2782;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px; /* ลดกล่องลงมา */
+}
+
+/* ปุ่มย้อนกลับอยู่ในกล่องข้อความ */
+.back-button {
+    background-color: white;
+    border: 3px solid #007BFF;
+    border-radius: 10px;
+    padding: 10px 18px; /* ปรับขนาดปุ่ม */
+    font-size: 16px; /* ขนาดตัวอักษร */
+    font-weight: bold;
+    color: #1E2782;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #B0C4DE;
+}
+
+
+
+
+   

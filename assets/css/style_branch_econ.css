@@ -1,0 +1,168 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #FFB085; /* สีพื้นหลังม่วง */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+html, body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    width: 100%;
+    height: 100%;
+}
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: white;
+    padding: 15px 20px;
+    position: relative;
+    clip-path: polygon(0 90%, 20% 95%, 40% 80%, 61% 65%, 80% 83%, 100% 68%, 100% 0, 0 0);
+}
+
+/* โลโก้ */
+.logo {
+    width: 70px;
+    height: auto;
+    margin-right: 15px;
+}
+
+/* ข้อความหัวข้อ */
+.header-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-text h1 {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #DB7A1C;
+    margin: 0;
+}
+
+.header-text h2 {
+    font-size: 1.2em;
+    font-weight: normal;
+    color: black;
+    margin: 0;
+}
+
+/* Main */
+main {
+    background-color: #FFB085;
+    display: flex;
+    align-items: flex-end; /* ให้ทุกอย่างชิดขอบล่างของ main */
+    justify-content: space-between;
+    padding: 20px 50px;
+    position: relative;
+    flex-grow: 1;
+    height: auto; /* ให้ main ขยายตามเนื้อหา */
+}
+
+/* รูปภาพตัวละครด้านซ้าย */
+.character-container {
+    width: 45%; /* ขยายพื้นที่ของรูป */
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* ให้รูปอยู่ติดกับ Footer */
+    height: 100%; /* ให้ container ขยายเต็มพื้นที่ของ main */
+}
+
+/* รูปตัวละคร */
+.character {
+    width: 100%; /* ทำให้รูปขยายเต็ม container */
+    max-width: 450px; /* กำหนดขนาดสูงสุด */
+    height: auto;
+    opacity: 0.9;
+}
+
+/* กล่องข้อมูล */
+.info-box {
+    width: 50%;
+    background-color: white;
+    border: 3px solid #FF8C42;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+    font-size: 1em;
+    font-weight: bold;
+    color: #FF8C42;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.info-button {
+    position: absolute; /* ทำให้สามารถจัดตำแหน่งปุ่มได้ */
+    bottom: 20px; /* ขยับปุ่มให้ห่างจากด้านล่างกรอบ 20px */
+    right: 20px; /* ขยับปุ่มให้ห่างจากด้านขวากรอบ 20px */
+    background-color: #FF8C42;
+    color: white;
+    text-decoration: none; /* ไม่ให้มีขีดเส้นใต้ */
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+/* ปรับขนาดข้อความภายใน */
+.info-box h2 {
+    font-size: 1.4em;
+    color: #FF7D00;
+    margin-bottom: 10px;
+}
+
+.info-box p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #FF8C42;
+}
+
+/* ปุ่มย้อนกลับ */
+.back-button {
+    background-color: white;
+    border: 3px solid #FF8C42;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #FF8C42;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #fde68a;
+}
+
+footer {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    min-height: clamp(40px, 10vh, 120px);
+    padding: clamp(10px, 3vh, 30px);
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+    font-size: clamp(12px, 2vw, 24px);
+    font-weight: bold;
+
+    /* ทำให้ Footer มีหยึกหยักรับกับคอลัมน์ */
+    clip-path: polygon(0 30%, 20% 10%, 40% 20%, 60% 23%, 80% 15%, 100% 30%, 100% 100%, 0 100%);
+}

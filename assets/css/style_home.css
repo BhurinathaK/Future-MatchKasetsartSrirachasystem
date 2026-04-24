@@ -1,0 +1,175 @@
+
+/* Reset และ Base Styles */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+}
+
+/* Header Styles */
+header {
+    width: 100%;
+    height: 30vh;
+    min-height: 200px;
+    background: #006C67;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    clip-path: polygon(0 80%, 20% 95%, 40% 85%, 60% 90%, 70% 85%, 100% 95%, 100% 0, 0 0);
+}
+
+.logo {
+    width: 30vw;
+    max-width: 150px;
+    min-width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Main Content Styles */
+main {
+    flex: 1;
+    width: 100%;
+    background-image: url("/p_pro/home1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5% 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Typography */
+h1 {
+    font-size: clamp(1.8em, 5vw, 3.5em);
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: white;
+    text-shadow: -2px -2px 0 black,  
+                 2px -2px 0 black,  
+                -2px 2px 0 black,  
+                 2px 2px 0 black;
+    padding: 0 10px;
+}
+
+p {
+    font-size: clamp(1.2em, 3vw, 2.5em);
+    color: white;
+    margin-bottom: 20px;
+    text-shadow: -2px -2px 0 black,  
+                 2px -2px 0 black,  
+                -2px 2px 0 black,  
+                 2px 2px 0 black;
+    padding: 0 10px;
+}
+
+/* Button Styles */
+.start-btn {
+    font-size: clamp(1em, 3vw, 1.8em);
+    font-weight: bold;
+    padding: 12px 30px;
+    min-width: 150px;
+    border: 3px solid black;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+.start-btn:hover {
+    background-color: #B2BB1E;
+    color: white;
+}
+
+/* Footer Styles */
+footer {
+    width: 100%;
+    min-height: clamp(40px, 10vh, 120px);
+    padding: clamp(10px, 3vh, 30px);
+    background-color: #006C67;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: clamp(12px, 2vw, 18px);
+    font-weight: bold;
+    clip-path: polygon(0 25%, 15% 10%, 35% 20%, 50% 10%, 65% 20%, 85% 10%, 100% 25%, 100% 100%, 0 100%);
+}
+
+.footer-text {
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+/* Media Queries สำหรับหน้าจอขนาดเล็ก */
+@media (max-width: 768px) {
+    header {
+        height: 25vh;
+        min-height: 150px;
+        clip-path: polygon(0 85%, 25% 95%, 50% 85%, 75% 95%, 100% 85%, 100% 0, 0 0);
+    }
+    
+    .logo {
+        width: 40vw;
+    }
+    
+    main {
+        padding: 10% 15px;
+    }
+    
+    h1 {
+        font-size: clamp(1.5em, 6vw, 2.5em);
+        margin-bottom: 5px;
+    }
+    
+    p {
+        font-size: clamp(1em, 4vw, 1.8em);
+        margin-bottom: 15px;
+    }
+    
+    .start-btn {
+        padding: 10px 25px;
+        min-width: 120px;
+    }
+    
+    footer {
+        clip-path: polygon(0 15%, 20% 5%, 40% 15%, 60% 5%, 80% 15%, 100% 5%, 100% 100%, 0 100%);
+        font-size: clamp(10px, 3vw, 14px);
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        height: 20vh;
+        min-height: 120px;
+        clip-path: polygon(0 90%, 30% 95%, 60% 90%, 100% 95%, 100% 0, 0 0);
+    }
+    
+    .logo {
+        width: 50vw;
+        min-width: 80px;
+    }
+    
+    main {
+        padding: 15% 10px;
+    }
+    
+    .footer-text br {
+        display: none;
+    }
+}
